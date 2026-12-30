@@ -1,0 +1,26 @@
+Git Helper licence
+
+Copyright (c) 2026 the maker of Git Helper. All rights reserved.
+
+Git Helper is free to use, but it is not open source.
+
+You may
+- install and use Git Helper on as many of your own devices as you like, at home and at work, at no cost;
+- share the link to Git Helper's official download page.
+
+Without written permission you may not
+- sell, rent or sublicense Git Helper, or publish copies of it somewhere else;
+- change Git Helper, or publish something made from it;
+- take Git Helper apart to get at its source code, except where the law allows this whatever a licence says;
+- use Git Helper's name or icon for another product.
+
+Parts made by others
+Git Helper contains programs made by others. They keep their own licences, and nothing here limits the rights those
+licences give you. They are listed in THIRD-PARTY.txt, which comes with every download.
+
+Git Helper runs Git, and the GitHub command line program if you publish to GitHub. Those are separate programs with their
+own licences. They are not part of this download.
+
+No warranty
+Git Helper is provided as it is, without any warranty. As far as the law allows, its maker is not
+liable for damage that comes from using it or from not being able to use it.
